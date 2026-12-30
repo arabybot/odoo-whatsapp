@@ -41,7 +41,7 @@ Meta charges for template messages by the customer's country. The modules are fr
 
 1. Download the branch of your version: [20.0](https://github.com/arabybot/odoo-whatsapp/archive/refs/heads/20.0.zip), [19.0](https://github.com/arabybot/odoo-whatsapp/archive/refs/heads/19.0.zip), [18.0](https://github.com/arabybot/odoo-whatsapp/archive/refs/heads/18.0.zip) or [17.0](https://github.com/arabybot/odoo-whatsapp/archive/refs/heads/17.0.zip). Or `git clone -b 18.0 https://github.com/arabybot/odoo-whatsapp`.
 2. Put the three `arabybot_whatsapp…` folders in one of the folders of your `addons_path`, and restart Odoo.
-3. Turn on developer mode, open **Apps**, choose **Update Apps List**, look for `arabybot` and install **ArabyBot WhatsApp**.
+3. Turn on developer mode, open **Apps**, choose **Update Apps List**, look for `arabybot` and install **WhatsApp Invoices**.
 4. In ArabyBot, open **Developer tools** and make a send key. In Odoo, open **WhatsApp → Settings**, paste it and save. The page answers with your number.
 5. Open **WhatsApp → What Customers Are Told**. Under each message there is a ready text: make that template in ArabyBot with the name written there, and press **Refresh the templates** when Meta has approved it. A template with the suggested name is chosen by itself.
 6. Press **WhatsApp** on an invoice of a customer who has your own number. When it looks right, turn on the messages you want.
@@ -87,7 +87,7 @@ The [workflow](.github/workflows/tests.yml) installs the modules in the official
 
 ![زر واتساب في فاتورة أودو يعرض الرسالة قبل إرسالها](docs/send-ar.png)
 
-**التثبيت:** حمّل فرع إصدارك ([20.0](https://github.com/arabybot/odoo-whatsapp/archive/refs/heads/20.0.zip)، [19.0](https://github.com/arabybot/odoo-whatsapp/archive/refs/heads/19.0.zip)، [18.0](https://github.com/arabybot/odoo-whatsapp/archive/refs/heads/18.0.zip)، [17.0](https://github.com/arabybot/odoo-whatsapp/archive/refs/heads/17.0.zip))، وضع المجلدات الثلاثة في مسار الوحدات عندك، وأعد تشغيل أودو، ثم حدّث قائمة التطبيقات وثبّت ArabyBot WhatsApp. بعدها الصق مفتاح الإرسال في «واتساب ← الإعدادات». وأودو أونلاين لا يقبل وحدات خارجية.
+**التثبيت:** حمّل فرع إصدارك ([20.0](https://github.com/arabybot/odoo-whatsapp/archive/refs/heads/20.0.zip)، [19.0](https://github.com/arabybot/odoo-whatsapp/archive/refs/heads/19.0.zip)، [18.0](https://github.com/arabybot/odoo-whatsapp/archive/refs/heads/18.0.zip)، [17.0](https://github.com/arabybot/odoo-whatsapp/archive/refs/heads/17.0.zip))، وضع المجلدات الثلاثة في مسار الوحدات عندك، وأعد تشغيل أودو، ثم حدّث قائمة التطبيقات وثبّت WhatsApp Invoices. بعدها الصق مفتاح الإرسال في «واتساب ← الإعدادات». وأودو أونلاين لا يقبل وحدات خارجية.
 
 الشرح خطوة بخطوة: [arabybot.com/integrations/odoo](https://arabybot.com/integrations/odoo).
 
@@ -99,7 +99,7 @@ Les textes des modèles sont prêts dans Odoo, dans les trois langues. Chaque me
 
 ![Le bouton WhatsApp sur une facture montre le message avant son envoi](docs/send-fr.png)
 
-**Installation :** téléchargez la branche de votre version, placez les trois dossiers dans votre `addons_path`, redémarrez Odoo, mettez à jour la liste des applications et installez ArabyBot WhatsApp. Collez ensuite votre clé d'envoi dans WhatsApp → Paramètres. Odoo Online n'accepte pas les modules externes.
+**Installation :** téléchargez la branche de votre version, placez les trois dossiers dans votre `addons_path`, redémarrez Odoo, mettez à jour la liste des applications et installez « WhatsApp Invoices ». Collez ensuite votre clé d'envoi dans WhatsApp → Paramètres. Odoo Online n'accepte pas les modules externes.
 
 Le guide pas à pas : [arabybot.com/integrations/odoo](https://arabybot.com/integrations/odoo?lang=fr).
 
